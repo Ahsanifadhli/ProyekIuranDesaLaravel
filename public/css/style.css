@@ -1,0 +1,35 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+#wrapper {
+  transition: all 0.3s ease;
+}
+
+#sidebar-wrapper {
+  width: 250px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+#page-content-wrapper {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  #sidebar-wrapper {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    z-index: 1000;
+  }
+
+  #sidebar-wrapper.active {
+    left: 0;
+  }
+
+  #page-content-wrapper {
+    padding: 1rem;
+  }
+}
